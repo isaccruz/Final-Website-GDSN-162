@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Cruz: Work: Interactive Final</title>
+<link href="../../css/main.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<header class="mainHeader">
+  <h1>Work: Interactive</h1>
+	<a href="../../index.htm"><img src="../../images/homeLinkImage.png" width="100" height="100" alt="Click to go back to my home page"/></a>
+	<div class="jsModule">
+    <script language="JavaScript">
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+<!--  Author: www.cgiscript.net  -->
+
+<!-- Begin
+
+// Get today's current date.
+var now = new Date();
+
+// Array list of days.
+var days = new Array('Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday');
+
+// Array list of months.
+var months = new Array('January','February','March','April','May','June','July','August','September','October','November','December');
+
+// Calculate the number of the current day in the week.
+var date = ((now.getDate()<10) ? "0" : "")+ now.getDate();
+
+// Calculate four digit year.
+function fourdigits(number)	{
+	return (number < 1000) ? number + 1900 : number;
+								}
+
+// Join it all together
+today =  days[now.getDay()] + ", " +
+         months[now.getMonth()] + " " +
+         date + ", " +
+         (fourdigits(now.getYear())) ;
+
+// Print out the data.
+document.write(today);
+
+//  End -->
+  </script>
+  </div>
+</header>
+<nav class="mainNav">
+  <ul>
+    <li><a href="../../index.htm">Home</a></li>
+    <li><a href="../../about/about.htm">About</a></li>
+    <li><a href="../work.htm" class="Hcurrent">Work</a></li>
+    <li><a href="../../contact/contact.htm">Contact</a></li>
+  </ul>
+</nav>
+<main class="workMainContent">
+  <p><a href="../advertising/advertising.htm"><img src="../images/advertisingNav.png" alt="Click to go to my advertising page" width="120" height="35"/></a></p>
+  <p><a href="../branding/branding.htm"><img src="../images/brandingNav.png" width="120" height="35" alt="Click to go to my branding page"/></a></p>
+  <p><a href="interactive.htm"><img src="../images/interactiveNav.png" alt="Click to go to my interactive page" width="120" height="35" class="Vcurrent"/></a></p>
+	<img src="images/finalImageMap.png" alt="" width="300" height="200" usemap="#imageMapMap" id="imageMap"/>
+    <map name="imageMapMap">
+      <area shape="poly" coords="20,63,60,47,54,20,119,3,136,29,178,21,195,50,25,99" href="../../contact/contact.htm">
+      <area shape="poly" coords="130,72,291,62,290,139,195,136,191,125,136,126" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank">
+      <area shape="poly" coords="286,161,255,160,255,144,217,140,184,144,146,139,138,132,108,127,92,101,60,95,18,112,11,143,20,178,77,187,100,177,127,182,229,192,241,196,265,197" href="https://open.spotify.com/album/5FrjDW96mCYw9ECc74c637?si=5wjDGxKXRKCf5sYA-G4lBg" target="_blank">
+    </map>
+    <map name="imageMap">
+      <area shape="poly" coords="19,63" href="#">
+  </map>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+</main>
+<footer class="mainFooter">
+  <h4><a href="../../index.htm">Home</a> | <a href="../../about/about.htm">About</a> | Work | <a href="../../contact/contact.htm">Contact</a></h4>
+</footer>
+</body>
+</html>

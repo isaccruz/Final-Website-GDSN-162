@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Cruz: Contact: Final</title>
+<link href="../css/main.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<header class="mainHeader">
+  <h1>Contact</h1>
+	<a href="../index.htm"><img src="../images/homeLinkImage.png" width="100" height="100" alt="Click to go back to my home page"/></a>
+	<div class="jsModule">
+    <script language="JavaScript">
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+<!--  Author: www.cgiscript.net  -->
+
+<!-- Begin
+
+// Get today's current date.
+var now = new Date();
+
+// Array list of days.
+var days = new Array('Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday');
+
+// Array list of months.
+var months = new Array('January','February','March','April','May','June','July','August','September','October','November','December');
+
+// Calculate the number of the current day in the week.
+var date = ((now.getDate()<10) ? "0" : "")+ now.getDate();
+
+// Calculate four digit year.
+function fourdigits(number)	{
+	return (number < 1000) ? number + 1900 : number;
+								}
+
+// Join it all together
+today =  days[now.getDay()] + ", " +
+         months[now.getMonth()] + " " +
+         date + ", " +
+         (fourdigits(now.getYear())) ;
+
+// Print out the data.
+document.write(today);
+
+//  End -->
+  </script>
+  </div>
+</header>
+<nav class="mainNav">
+  <ul>
+    <li><a href="../index.htm">Home</a></li>
+    <li><a href="../about/about.htm">About</a></li>
+    <li><a href="../work/work.htm">Work</a></li>
+    <li><a href="contact.htm" class="Hcurrent">Contact</a></li>
+  </ul>
+</nav>
+<main class="contactMainContent">
+  <p><a href="mailto:isac.cruzalvarado5011@my.riohondo.edu">isac.cruzalvarado5011@my.riohondo.edu</a></p>
+  <a href="mailto:isac.cruzalvarado5011@my.riohondo.edu"><img src="images/mail144X104px.png" alt="Click here to send me an email" width="144" height="104" id="email"/></a>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+<img src="images/transGIFnoMatte.gif" alt="Transparent GIF without matte" width="150" height="100" id="noMatte"/><img src="images/transGIFmatte.gif" alt="Transparent GIF with matte" width="150" height="100" id="matte"/>
+</main>
+<footer class="mainFooter">
+  <h4><a href="../index.htm">Home</a> | <a href="../about/about.htm">About</a> | <a href="../work/work.htm">Work</a> | <a href="contact.htm" class="current">Contact</a></h4>
+</footer>
+</body>
+</html>

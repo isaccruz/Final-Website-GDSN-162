@@ -1,0 +1,395 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, sans-serif;
+	width: 900px;
+	margin-right: auto;
+	margin-left: auto;
+	background-image: url(../images/bodyFullBkgnd.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.mainHeader {
+	height: 120px;
+	background-color: #062601;
+	text-align: center;
+	position: relative;
+}
+.mainHeader h1 {
+	color: #0FA626;
+	padding-top: 30px;
+}
+
+.mainHeader img {
+	position: absolute;
+	left: 10px;
+	top: 10px;
+}
+
+.mainHeader .jsModule {
+	color: #0FA626;
+	width: auto;
+	height: 16px;
+	padding-top: 2px;
+	padding-bottom: 2px;
+	padding-left: 4px;
+	padding-right: 4px;
+	position: absolute;
+	top: 75px;
+	background-color: #062601;
+	text-align: center;
+	left: 355px;
+	right: auto;
+}
+#skyBanner  {
+	position: absolute;
+	top: 0px;
+	left: 910px;
+}
+
+.mainNav {
+	height: 65px;
+	background-color: #0D0D0D;
+	position: relative;
+}
+.mainNav ul {
+	padding: 0px;
+	margin: 0px;
+	list-style-type: none;
+	position: absolute;
+	left: 320px;
+	top: 40px;
+}
+
+.mainNav ul li {
+	padding: 0px;
+	margin: 0px;
+	display: inline;
+}
+.mainNav ul li a {
+	background-color: #0D0D0D;
+	padding: 8px;
+	color: #EDF2C9;
+	margin: 4px;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+	text-decoration: none;
+	border-radius: 8px 8px 0px 0px;
+}
+
+.mainNav ul li a:link  , .mainNav ul li a:visited{
+	background-color: #0D5902;
+	padding: 8px;
+	color: #EDF2C9;
+	margin: 4px;
+	border-top-right-radius: 4px;
+	border-top-left-radius: 4px;
+	font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, sans-serif;
+	text-decoration: none;
+}
+
+.mainNav ul li a:hover  , .mainNav ul li a:active{
+	background-color: #EDF2C9;
+	padding: 8px;
+	color: #0D5902;
+	margin: 4px;
+	border-top-right-radius: 4px;
+	border-top-left-radius: 4px;
+	font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, sans-serif;
+	text-decoration: none;
+}
+.mainNav ul li a.Hcurrent      {
+	background-color: #EDF2C9;
+	padding: 8px;
+	color: #0D5902;
+	margin: 4px;
+	border-top-right-radius: 4px;
+	border-top-left-radius: 4px;
+	font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, sans-serif;
+	text-decoration: none;
+	cursor: default;
+}
+
+
+.mainContent {
+	background-color: #EDF2C9;
+	position: relative;
+	color: #0D5902;
+}
+
+.mainContent p {
+	padding: 14px;
+	margin: 0px;
+}
+
+.mainContent p img {
+	float: left;
+	padding-right: 10px;
+	border-right: 2px solid #0D0D0D;
+	margin-right: 10px;
+}
+
+.aboutMainContent {
+	background-repeat: repeat;
+	position: relative;
+	overflow: auto;
+	background-color: #EDF2C9;
+}
+
+.aboutMainContent .leftAside {
+	width: 300px;
+	height: 200px;
+	margin-top: 14px;
+	padding-top: 10px;
+	padding-right: 10px;
+	padding-left: 10px;
+	padding-bottom: 30px;
+	margin-right: 14px;
+	float: left;
+	background-color: #0D5902;
+	color: #EDF2C9;
+	border-top-right-radius: 20px;
+	border-bottom-right-radius: 20px;
+	text-align: left;
+}
+.aboutMainContent p {
+	text-align: right;
+	padding-top: 0px;
+	margin-right: 14px;
+}
+.aboutMainContent p a {
+	color: #0D5902;
+}
+.aboutMainContent p a:hover  {
+	color: #0FA635;
+}
+.aboutMainContent h3 {
+	text-align: center;
+	width: 100px;
+	margin-left: 145px;
+	padding-top: 5px;
+	color: #EDF2C9;
+	border-top-left-radius: 15px;
+	border-top-right-radius: 15px;
+	background-color: #0D5902;
+	padding-bottom: 0px;
+	margin-bottom: 0px;
+}
+.aboutMainContent .LBpeople {
+	width: 610px;
+	text-align: center;
+	margin-left: auto;
+	margin-right: auto;
+	margin-bottom: 25px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	background-color: #0D5902;
+}
+.LBpeople a img {
+	margin-left: 10px;
+	padding: 10px;
+	margin-right: 10px;
+	border: 2px solid #0FA626;
+}
+.LBpeople a:hover img {
+	margin-left: 10px;
+	padding: 10px;
+	margin-right: 10px;
+	border: 2px solid #EDF2C9;
+}
+.aboutMainContent .LBplants {
+	width: 610px;
+	text-align: center;
+	margin-left: auto;
+	margin-right: auto;
+	margin-bottom: 25px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	background-color: #0D5902;
+}
+.LBplants a img {
+	margin-left: 10px;
+	padding: 10px;
+	margin-right: 10px;
+	border: 2px solid #0FA626;
+}
+.LBplants a:hover img {
+	margin-left: 10px;
+	padding: 10px;
+	margin-right: 10px;
+	border: 2px solid #EDF2C9;
+}
+.aboutMainContent .LBanimals {
+	width: 610px;
+	text-align: center;
+	margin-left: auto;
+	margin-right: auto;
+	margin-bottom: 25px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	background-color: #0D5902;
+}
+.LBanimals a img {
+	margin-left: 10px;
+	padding: 10px;
+	margin-right: 10px;
+	border: 2px solid #0FA626;
+}
+.LBanimals a:hover img {
+	margin-left: 10px;
+	padding: 10px;
+	margin-right: 10px;
+	border: 2px solid #EDF2C9;
+}
+.workMainContent {
+	position: relative;
+	color: #0D5902;
+	background-image: url(../work/images/largeTile.png);
+}
+.workMainContent p {
+	padding-top: 14px;
+	padding-right: 14px;
+	margin: 0px;
+}
+.workMainContent p a img {
+	padding-top: 10px;
+}
+.workMainContent p a img:hover  , .workMainContent p a img:active{
+	padding-top: 10px;
+	background-color: #0FA635;
+
+}
+
+.workMainContent p a img.Vcurrent     {
+	background-color: #0FA635;
+	padding-top: 10px;
+
+}
+
+.workMainContent #top a:link   , .workMainContent #top a:visited{
+	color: #0D5902;
+}
+.workMainContent #top a:hover    , .workMainContent #top a:active{
+	color: #0FA635;
+}
+.workMainContent #middle a:link  , .workMainContent #middle a:visited{
+	color: #0D5902;
+}
+.workMainContent #middle a:hover   , .workMainContent #middle a:active{
+	color: #0FA635;
+}
+.workMainContent #bottom a:link   , .workMainContent #bottom a:visited{
+	color: #0D5902;
+}
+.workMainContent #bottom a:hover    , .workMainContent #bottom a:active{
+	color: #0FA635;
+}
+#AHTDAd   {
+	position: absolute;
+	left: 240px;
+	top: 20px;
+
+}
+#LACFAd {
+	left: 465px;
+	position: absolute;
+	top: 20px;
+}
+#olympics {
+	position: absolute;
+	left: 170px;
+	top: 20px;
+}
+#luminaFizz   {
+	position: absolute;
+	left: 470px;
+	top: 20px;
+}
+#imageMap {
+	position: absolute;
+	top: 70px;
+	left: 300px;
+
+}
+
+.contactMainContent {
+	background-color: #EDF2C9;
+	position: relative;
+	color: #0D5902;
+	background-image: url(../contact/images/sectionBkgnd.png);
+	background-position: 100% 100%;
+	background-repeat: no-repeat;
+	overflow: auto;
+}
+.contactMainContent p {
+	padding-top: 7px;
+	padding-right: 14px;
+	padding-left: 14px;
+}
+.contactMainContent p a {
+	color: #0D5902;
+}
+.contactMainContent p a:hover  , .contactMainContent p a:active{
+	color: #0FA635;
+}
+#email {
+	padding-left: 14px;
+}
+
+#noMatte {
+	position: absolute;
+	left: 280px;
+	top: 190px;
+}
+#matte {
+	position: absolute;
+	left: 470px;
+	top: 190px;
+}
+
+
+
+
+
+
+
+
+.mainFooter {
+	height: 35px;
+	background-color: #0D0D0D;
+	text-align: center;
+	padding-top: 15px;
+}
+
+.mainFooter h4 {
+	margin: 0px;
+	color: #0FA635;
+	text-decoration: none;
+}
+.mainFooter h4 a:link   , .mainFooter h4 a:visited{
+	text-decoration: none;
+	color: #0FA635;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen{
+}
+.mainFooter h4 a:hover  , .mainFooter h4 a:active{
+	color: #EDF2C9;
+	text-decoration: none;
+}
+.mainFooter h4 a.current  {
+	margin: 0px;
+	color: #EDF2C9;
+	text-decoration: underline;
+}
